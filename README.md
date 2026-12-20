@@ -2,13 +2,15 @@
 
 :octocat: Some things about me:
 
-- 🔭 I'm a Data Science Enthusiast.
-- 🎓 I'm currently pursuing B.Tech in Artificial Intelligence and Data Science in LSP Government College of Engineering, Ratnagiri.
-- 🌱 I’m currently learning Machine Learning, NLP, DevOps, MLOps.
-- 🤝 I’m looking to collaborate on open-source projects.
-- 📫 How to reach me: maryampanjri63@gmail.com
-- 🚀 Pioneer of Open-Source Community @Depths.
-- 🎉 Contributor @Hacktoberfest'23 & '24 and @GSSoC Extd'24
+- 🔭 I'm an AI & Data Science Graduate passionate about Data Science and Artificial Intelligence.
+- 🎓 Graduated with a B.Tech in Artificial Intelligence and Data Science.
+- 🌱 I'm currently exploring Machine Learning, Generative AI, Agentic AI, NLP, and MLOps.
+- 💻 I work with Python, SQL, Excel, Machine Learning, Data Analytics, Power BI, and Tableau.
+- 🤝 I'm open to collaborating on Open-Source Projects.
+- 📫 How to reach me: [maryampanjri63@gmail.com](mailto:maryampanjri63@gmail.com)
+- 🚀 Pioneer of the Open-Source Community @Depths.
+- 🎉 Hacktoberfest 2023 & 2024 and GSSoC Extended 2024 Contributor.
+- 🏆 GSSoC Extended 2024: Ranked 741 among 40,000+ participants.
   
 ## 🔥 Holopin board for Hacktoberfest
   
