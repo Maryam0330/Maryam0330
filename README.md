@@ -20,12 +20,12 @@
 ## 🪶 GSSoC Extd (2024) Badges
 
 <p align="center">
-  <img src="https://drive.google.com/thumbnail?id=1c8AkE3OvlJnNvbiDsqKNQjyL_OMuHacx&sz=w300" width="100" alt="GSSoC Badge 1" />
-  <img src="https://drive.google.com/thumbnail?id=1zIjH4d0wDh5tq3ee-UXYAjuI9BnHeIHZ&sz=w300" width="100" alt="GSSoC Badge 2" />
-  <img src="https://drive.google.com/thumbnail?id=1KTUIaJI4Md2HYH41AmtsIHOC3fb3DfBJ&sz=w300" width="100" alt="GSSoC Badge 3" />
-  <img src="https://drive.google.com/thumbnail?id=1FI6FYbYDLUs4uiMpvmRNCSkipiCpcyHq&sz=w300" width="100" alt="GSSoC Badge 4" />
-  <img src="https://drive.google.com/thumbnail?id=11133048lh4AcAXZVbaVVlIzGGTZsY8v_&sz=w300" width="100" alt="GSSoC Badge 5" />
-  <img src="https://drive.google.com/thumbnail?id=10ipdFiXQEpDcz4nAmQvyzN-FNATgZFAC&sz=w300" width="100" alt="GSSoC Badge 6" />
+  <img src="https://drive.google.com/thumbnail?id=1c8AkE3OvlJnNvbiDsqKNQjyL_OMuHacx&sz=w400" width="130" alt="GSSoC Badge 1" />
+  <img src="https://drive.google.com/thumbnail?id=1zIjH4d0wDh5tq3ee-UXYAjuI9BnHeIHZ&sz=w400" width="130" alt="GSSoC Badge 2" />
+  <img src="https://drive.google.com/thumbnail?id=1KTUIaJI4Md2HYH41AmtsIHOC3fb3DfBJ&sz=w400" width="130" alt="GSSoC Badge 3" />
+  <img src="https://drive.google.com/thumbnail?id=1FI6FYbYDLUs4uiMpvmRNCSkipiCpcyHq&sz=w400" width="130" alt="GSSoC Badge 4" />
+  <img src="https://drive.google.com/thumbnail?id=11133048lh4AcAXZVbaVVlIzGGTZsY8v_&sz=w400" width="130" alt="GSSoC Badge 5" />
+  <img src="https://drive.google.com/thumbnail?id=10ipdFiXQEpDcz4nAmQvyzN-FNATgZFAC&sz=w400" width="130" alt="GSSoC Badge 6" />
 </p>
 
 
