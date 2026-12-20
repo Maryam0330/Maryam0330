@@ -1,10 +1,7 @@
- <h1 align="center">Hi 👋, I'm Maryam</h1>
-
-<h3 align="center">AI & Data Science Graduate | Data Analyst | Aspiring AI Engineer</h3>
-
 <p align="center">
-  Passionate about leveraging data, machine learning, and artificial intelligence to solve real-world problems and build impactful solutions.
+  <img src="https://drive.google.com/uc?export=view&id=1sQBRuBjQ5uoOHTAq5onAG9i8UYBkxhlw" alt="Maryam Panjri GitHub Banner" width="100%" />
 </p>
+
 
 ### :octocat: About Me
 
