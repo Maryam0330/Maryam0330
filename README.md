@@ -1,16 +1,20 @@
-### Hello there 👋, I'm Maryam! 
+ <h1 align="center">Hi 👋, I'm Maryam</h1>
 
-:octocat: Some things about me:
+<h3 align="center">AI & Data Science Graduate | Data Analyst | Aspiring AI Engineer</h3>
 
-- 🔭 I'm an AI & Data Science Graduate passionate about Data Science and Artificial Intelligence.
-- 🎓 Graduated with a B.Tech in Artificial Intelligence and Data Science.
-- 🌱 I'm currently exploring Machine Learning, Generative AI, Agentic AI, NLP, and MLOps.
-- 💻 I work with Python, SQL, Excel, Machine Learning, Data Analytics, Power BI, and Tableau.
-- 🤝 I'm open to collaborating on Open-Source Projects.
-- 📫 How to reach me: [maryampanjri63@gmail.com](mailto:maryampanjri63@gmail.com)
-- 🚀 Pioneer of the Open-Source Community @Depths.
-- 🎉 Hacktoberfest 2023 & 2024 and GSSoC Extended 2024 Contributor.
-- 🏆 GSSoC Extended 2024: Ranked 741 among 40,000+ participants.
+<p align="center">
+  Passionate about leveraging data, machine learning, and artificial intelligence to solve real-world problems and build impactful solutions.
+</p>
+
+### :octocat: About Me
+
+- 🎓 B.Tech Graduate in Artificial Intelligence & Data Science.
+- 🔍 Interested in Data Science, Machine Learning, and Artificial Intelligence.
+- 🌱 Exploring Generative AI, Agentic AI, NLP, and MLOps.
+- 💻 Skilled in Python, SQL, Excel, Machine Learning, and Data Analytics.
+- 📊 Experienced with Power BI, Tableau, and Looker Studio.
+- 🤝 Open to collaborating on AI, Data Science, and Open-Source projects.
+- 📫 Reach me at: [maryampanjri63@gmail.com](mailto:maryampanjri63@gmail.com)
   
 ## 🔥 Holopin board for Hacktoberfest
   
@@ -31,32 +35,79 @@
 
 ## 🌐 Socials
 
-<a href="mailto:maryampanjri63@gmail.com" target="_top"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail Badge"></a>
-<a href="https://www.linkedin.com/in/maryam-panjri/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"></a>
-<a href="https://x.com/maryam_panjri" target="_blank"><img src="https://img.shields.io/badge/X-black?style=for-the-badge&logo=x&logoColor=white" alt="X Badge"></a>
-<a href="https://www.hackerrank.com/profile/maryampanjri63" target="_blank"><img src="https://img.shields.io/badge/-Hackerrank-black?style=for-the-badge&logo=HackerRank&logoColor=2EC866" alt="Hackerrank Badge"></a>
-<a href="https://leetcode.com/u/1kriDZgoj5/" target="_blank"><img src="https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=white" alt="LeetCode Badge"></a>
-<a href="https://github.com/Maryam0330" target="_blank"><img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Badge"></a>
+<a href="mailto:maryampanjri63@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
+<a href="https://www.linkedin.com/in/maryam-panjri/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://x.com/maryam_panjri"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+<a href="https://www.hackerrank.com/profile/maryampanjri63"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"></a>
+<a href="https://leetcode.com/u/1kriDZgoj5/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"></a>
+
+## 💻 Programming Languages & Databases
+
+[![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)](https://www.python.org/)
+[![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
+[![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)](https://www.r-project.org/)
+[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
+
+## 📊 Data Science & Machine Learning
+
+[![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org/)
+[![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
+[![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)](https://matplotlib.org/)
+[![Seaborn](https://img.shields.io/badge/Seaborn-76B900?style=for-the-badge&logo=python&logoColor=white)](https://seaborn.pydata.org/)
+[![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
 
 
-## 🔧 Tech Stacks
- 
-[![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)](https://www.python.org)
-[![MySQL](https://img.shields.io/badge/MySQL-007BFF?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
-[![R](https://img.shields.io/badge/R-007BFF?style=for-the-badge&logo=r&logoColor=white)](https://www.r-project.org/)
-[![Numpy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org)
-[![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org)
-[![Matplotlib](https://img.shields.io/badge/Matplotlib-%23013243.svg?style=for-the-badge&logo=matplotlib&logoColor=white)](https://matplotlib.org/)
-[![Seaborn](https://img.shields.io/badge/Seaborn-%23776A61.svg?style=for-the-badge&logo=seaborn&logoColor=white)](https://seaborn.pydata.org/)
-[![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-%23F7931A.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org)
-[![Jupyter Notebook](https://img.shields.io/badge/Jupyter-F37626.svg?&style=for-the-badge&logo=Jupyter&logoColor=white)](https://jupyter.org)
-
-## Others
+## 📈 Data Visualization & Business Intelligence
 
 [![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)](https://www.microsoft.com/en-us/microsoft-365/excel)
-[![PowerBI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com)
-[![Tableau](https://img.shields.io/badge/Tableau-white?style=for-the-badge&logo=tableau&logoColor=blue)](https://www.tableau.com)
+[![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
+[![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)](https://www.tableau.com/)
+[![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white)](https://lookerstudio.google.com/)
 
-## Profile views
+## 📧 Digital Marketing & CRM
 
-<img src="https://komarev.com/ghpvc/?username=Maryam0330&color=blue" alt="Profile Views" width="120"/>
+[![Google Analytics](https://img.shields.io/badge/Google_Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white)](https://analytics.google.com/)
+[![Adobe Campaign](https://img.shields.io/badge/Adobe_Campaign-DA291C?style=for-the-badge&logo=adobe&logoColor=white)](https://business.adobe.com/products/campaign/adobe-campaign.html)
+[![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)](https://sheets.google.com/)
+
+## 🛠️ Development & Tools
+
+[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
+[![Jupyter Notebook](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](https://jupyter.org/)
+[![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com/)
+[![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io/)
+
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Maryam0330&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Maryam0330&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Maryam0330&theme=tokyonight&hide_border=true" />
+</p>
+
+
+## 🌍 Open Source Contributions
+
+- 🎉 Hacktoberfest 2023 & 2024 Contributor.
+- 🏆 GSSoC Extended 2024 Contributor.
+- 🚀 Open-source Contributor at Depths.
+
+---
+
+<h3 align="center">💬 Let's Connect & Collaborate!</h3>
+
+<p align="center">
+  Explore my repositories and feel free to connect!
+  <br>⭐ Don't forget to star projects you like!
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Maryam0330&color=blue&style=flat-square&label=Profile+Views" />
+</p>
