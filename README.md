@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://drive.google.com/uc?export=view&id=1sQBRuBjQ5uoOHTAq5onAG9i8UYBkxhlw" alt="Maryam Panjri GitHub Banner" width="75%" />
+  <img src="https://drive.google.com/uc?export=view&id=1sQBRuBjQ5uoOHTAq5onAG9i8UYBkxhlw" alt="Maryam Panjri GitHub Banner" width="80%" />
 </p>
 
 
